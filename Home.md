@@ -1,1 +1,1 @@
-Welcome to the cdsv-python-1 wiki!
+# Welcome to Coder Dojo Silicon Valley Python. Check out the pages to the right for code guides and scripts
