@@ -1,2 +1,2 @@
 This page ends here
-Coder Dojo Silicon Valley
+ | Coder Dojo Silicon Valley
