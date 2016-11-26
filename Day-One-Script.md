@@ -1,4 +1,8 @@
 # Welcome to Python Day One
+***
+***
+
+
 
 ## Printing
 Printing is incredibly important in Python. Printing allows you to print to the console. Here is the command for printing:
@@ -32,3 +36,14 @@ and `4` should be printed to the console
 
 
 
+***
+###Types of variables
+
+There are lots of kinds of variables in Python, but these are the main ones
+
+* String (a **string** of characters such as a word, phrase, or sentence)
+* Integer (a number with no decimal points
+* Float (a decimal number)
+* Boolean (True or False) _When using Booleans, always have the first letters of True and False capitalized_
+
+Strings are noted by quotes: for example `"hello"` is a valid string, while `hello` is not.
