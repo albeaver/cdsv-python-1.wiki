@@ -13,4 +13,22 @@ _Allow for a couple of minutes to play around with printing_
 
 ***
 
+##Variables
+_Talk about what a variable is_
+
+
+
+`a = 1`
+
+
+type in 
+
+
+`print(a)`
+
+
+and `4` should be printed to the console
+
+
+
 
