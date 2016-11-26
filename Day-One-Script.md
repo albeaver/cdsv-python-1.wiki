@@ -8,8 +8,16 @@
 
 ## Printing
 Printing is incredibly important in Python. Printing allows you to print to the console. Here is the command for printing:
-`print('string')`
-On your python command line, type in `print("Hello World")`.
+```python
+print('string')
+```
+
+
+
+On your python command line, type in
+```python
+print("Hello World")
+```
 
 Now press the **ENTER** key on your keyboard. You should see a new line that says `Hello World`. 
 
@@ -23,15 +31,17 @@ _Allow for a couple of minutes to play around with printing_
 _Talk about what a variable is_
 
 
+```python
+a = 1
+```
 
-`a = 1`
 
 
 type in 
 
-
-`print(a)`
-
+```python
+print(a)
+```
 
 and `4` should be printed to the console
 
@@ -63,4 +73,22 @@ b = 2
 print(b)
 myName = "Alex"
 print(myName)
+```
+> AT THIS POINT, YOU NEED TO GET PEOPLE OUT OF THE INTERPRETER. SPEND A COUPLE OF MINUTES ON LEARNING HOW TO CREATE A NEW FILE _Remember: all files [especially on Windows] need to have .py at the end._
+
+***
+_Create a 'contact card' like seen at <https://github.com/albeaver/cdsv-python-1/blob/master/contactplaygroundfinal.py>_
+***
+
+
+##Input and Output
+Input is incredibly useful in any program. You don't want the same exact thing to happen every time. Users want to be able to interact with the app. We can add interactivity very easily in Python.
+>Go back to interpreter
+```python
+yourName = input("Enter your name: ")
+```
+When you run the code, you should see `Enter your name: `
+Now,
+```python
+print(yourName)
 ```
