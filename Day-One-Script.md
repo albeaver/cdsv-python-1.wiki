@@ -1,5 +1,7 @@
 # Welcome to Python Day One
-***
+
+##This is the script, and will be used as a guide for presenting. This is intended for the presenter, however, you can look at this if you would like. I recommend you look at the code snippets for reference. If you would like to look at this, it is perfectly fine.
+
 ***
 
 
