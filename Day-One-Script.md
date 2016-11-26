@@ -38,7 +38,7 @@ and `4` should be printed to the console
 
 
 
-***
+
 ###Types of variables
 
 There are lots of kinds of variables in Python, but these are the main ones
@@ -49,3 +49,18 @@ There are lots of kinds of variables in Python, but these are the main ones
 * Boolean (True or False) _When using Booleans, always have the first letters of True and False capitalized_
 
 Strings are noted by quotes: for example `"hello"` is a valid string, while `hello` is not.
+
+
+###Defining Variables
+Defining variables is very easy in python. All you need to do is type `[name] = [value]`, replacing [name] and [value] with the variable name and value.
+
+_Try using different variables in interpreter_
+
+```python
+a = 1
+print(a)
+b = 2
+print(b)
+myName = "Alex"
+print(myName)
+```
